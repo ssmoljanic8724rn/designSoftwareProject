@@ -1,0 +1,2122 @@
+[GREŠKA][26.10.2025. 18:07] Workspace ne može biti obrisan.
+[OBAVEŠTENJE][26.10.2025. 18:07] Projekat uspešno dodat!
+[UPOZORENJE][26.10.2025. 18:07] Ovo je samo upozorenje.
+[GREŠKA][26.10.2025. 18:07] Workspace ne može biti obrisan.
+[OBAVEŠTENJE][26.10.2025. 18:07] Projekat uspešno dodat!
+[UPOZORENJE][26.10.2025. 18:07] Ovo je samo upozorenje.
+[OBAVEŠTENJE][02.11.2025. 03:21] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 03:21] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 03:22] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 03:22] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 03:22] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 03:22] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 03:27] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 03:27] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 13:23] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 13:23] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 13:30] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 13:30] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 13:33] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 13:33] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 13:36] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 13:36] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 13:39] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 13:39] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 13:39] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 13:39] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 13:39] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 13:39] Projekat uspešno dodat u Workspace.
+[GREŠKA][02.11.2025. 13:39] Čvor mora imati naziv.
+[GREŠKA][02.11.2025. 13:39] Čvor mora imati naziv.
+[GREŠKA][02.11.2025. 13:39] Čvor mora imati naziv.
+[GREŠKA][02.11.2025. 13:39] Čvor mora imati naziv.
+[GREŠKA][02.11.2025. 13:40] Čvor mora imati naziv.
+[GREŠKA][02.11.2025. 13:40] Čvor mora imati naziv.
+[OBAVEŠTENJE][02.11.2025. 13:43] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 13:43] Projekat uspešno dodat u Workspace.
+[GREŠKA][02.11.2025. 13:43] Čvor mora imati naziv.
+[GREŠKA][02.11.2025. 13:43] Čvor mora imati naziv.
+[OBAVEŠTENJE][02.11.2025. 14:59] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 14:59] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 14:59] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][02.11.2025. 14:59] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][02.11.2025. 15:04] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 15:04] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 15:06] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 15:06] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 15:06] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][02.11.2025. 15:06] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][02.11.2025. 15:31] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 15:31] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 15:34] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 15:34] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 15:38] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 15:38] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 15:46] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 15:46] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 15:46] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 15:46] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 15:47] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 15:47] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 15:52] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 15:52] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 15:56] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 15:56] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 15:59] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 15:59] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 16:58] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 16:58] Projekat uspešno dodat u Workspace.
+[GRESKA][02.11.2025. 18:59] Workspace se ne može obrisati!
+[GRESKA][02.11.2025. 18:59] Workspace se ne može obrisati!
+[GRESKA][02.11.2025. 18:59] Workspace se ne može obrisati!
+[GRESKA][02.11.2025. 18:59] Workspace se ne može obrisati!
+[OBAVEŠTENJE][02.11.2025. 18:59] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 18:59] Projekat uspešno dodat u Workspace.
+[GRESKA][02.11.2025. 18:59] Workspace se ne može obrisati!
+[GRESKA][02.11.2025. 18:59] Workspace se ne može obrisati!
+[OBAVEŠTENJE][02.11.2025. 19:01] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 19:01] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 19:07] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 19:07] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 19:08] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 19:08] Projekat uspešno dodat u Workspace.
+[GREŠKA][02.11.2025. 19:16] Workspace se ne može obrisati.
+[GREŠKA][02.11.2025. 19:16] Workspace se ne može obrisati.
+[GREŠKA][02.11.2025. 19:26] Workspace se ne može obrisati.
+[GREŠKA][02.11.2025. 19:26] Workspace se ne može obrisati.
+[OBAVEŠTENJE][02.11.2025. 19:27] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 19:27] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 19:27] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 19:27] Projekat uspešno dodat u Workspace.
+[GREŠKA][02.11.2025. 19:27] Workspace se ne može obrisati.
+[GREŠKA][02.11.2025. 19:27] Workspace se ne može obrisati.
+[OBAVEŠTENJE][02.11.2025. 19:27] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][02.11.2025. 19:27] Projekat uspešno uklonjen iz Workspace-a.
+[GREŠKA][02.11.2025. 19:28] Čvor mora imati naziv.
+[GREŠKA][02.11.2025. 19:28] Čvor mora imati naziv.
+[OBAVEŠTENJE][02.11.2025. 19:28] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 19:28] Projekat uspešno dodat u Workspace.
+[GRESKA][02.11.2025. 19:31] Workspace se ne može obrisati!
+[GRESKA][02.11.2025. 19:31] Workspace se ne može obrisati!
+[GRESKA][02.11.2025. 19:31] Workspace se ne može obrisati!
+[GRESKA][02.11.2025. 19:31] Workspace se ne može obrisati!
+[OBAVEŠTENJE][02.11.2025. 19:32] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 19:32] Projekat uspešno dodat u Workspace.
+[GREŠKA][02.11.2025. 19:32] Čvor mora imati naziv.
+[GREŠKA][02.11.2025. 19:32] Čvor mora imati naziv.
+[OBAVEŠTENJE][02.11.2025. 19:52] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 19:52] Projekat uspešno dodat u Workspace.
+[GREŠKA][02.11.2025. 19:52] Čvor mora imati naziv.
+[GREŠKA][02.11.2025. 19:52] Čvor mora imati naziv.
+[OBAVEŠTENJE][02.11.2025. 19:52] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][02.11.2025. 19:52] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][02.11.2025. 20:58] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 20:58] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 21:13] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 21:13] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 21:17] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 21:17] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 21:32] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 21:32] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 21:35] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 21:35] Projekat uspešno dodat u Workspace.
+[GREŠKA][02.11.2025. 21:35] Čvor mora imati naziv.
+[GREŠKA][02.11.2025. 21:35] Čvor mora imati naziv.
+[OBAVEŠTENJE][02.11.2025. 21:59] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 21:59] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 22:17] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 22:17] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 22:17] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][02.11.2025. 22:17] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][02.11.2025. 22:17] Slajd uspešno dodat u prezentaciju Presentation52.
+[OBAVEŠTENJE][02.11.2025. 22:17] Slajd uspešno dodat u prezentaciju Presentation52.
+[OBAVEŠTENJE][02.11.2025. 22:17] Slajd uspešno uklonjen iz prezentacije Presentation52.
+[OBAVEŠTENJE][02.11.2025. 22:17] Slajd uspešno uklonjen iz prezentacije Presentation52.
+[GREŠKA][02.11.2025. 22:17] Projekat mora sadržati bar jednu prezentaciju ili slajd.
+[GREŠKA][02.11.2025. 22:17] Projekat mora sadržati bar jednu prezentaciju ili slajd.
+[OBAVEŠTENJE][02.11.2025. 22:17] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][02.11.2025. 22:17] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][02.11.2025. 22:17] Slajd uspešno dodat u prezentaciju Presentation84.
+[OBAVEŠTENJE][02.11.2025. 22:17] Slajd uspešno dodat u prezentaciju Presentation84.
+[OBAVEŠTENJE][02.11.2025. 22:17] Element uspešno uklonjen iz projekta Untitled.
+[OBAVEŠTENJE][02.11.2025. 22:17] Element uspešno uklonjen iz projekta Untitled.
+[OBAVEŠTENJE][02.11.2025. 22:17] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][02.11.2025. 22:17] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][02.11.2025. 22:18] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 22:18] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 22:18] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][02.11.2025. 22:18] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][02.11.2025. 22:18] Slajd uspešno dodat u prezentaciju Presentation55.
+[OBAVEŠTENJE][02.11.2025. 22:18] Slajd uspešno dodat u prezentaciju Presentation55.
+[OBAVEŠTENJE][02.11.2025. 22:24] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 22:24] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 22:24] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][02.11.2025. 22:24] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][02.11.2025. 22:25] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 22:25] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 22:25] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][02.11.2025. 22:25] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][02.11.2025. 22:25] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][02.11.2025. 22:25] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][02.11.2025. 22:25] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 22:25] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 22:25] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][02.11.2025. 22:25] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][02.11.2025. 22:47] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 22:47] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 22:47] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][02.11.2025. 22:47] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][02.11.2025. 22:52] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 22:52] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 22:52] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][02.11.2025. 22:52] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][02.11.2025. 22:53] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][02.11.2025. 22:53] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][02.11.2025. 22:54] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 22:54] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 22:54] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][02.11.2025. 22:54] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][02.11.2025. 22:58] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 22:58] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 22:58] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][02.11.2025. 22:58] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][02.11.2025. 22:58] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][02.11.2025. 22:58] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][02.11.2025. 22:59] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 22:59] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 22:59] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][02.11.2025. 22:59] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][02.11.2025. 23:03] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 23:03] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 23:03] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][02.11.2025. 23:03] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][02.11.2025. 23:03] Slajd uspešno dodat u prezentaciju Presentation96.
+[OBAVEŠTENJE][02.11.2025. 23:03] Slajd uspešno dodat u prezentaciju Presentation96.
+[OBAVEŠTENJE][02.11.2025. 23:05] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 23:05] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 23:07] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 23:07] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 23:07] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][02.11.2025. 23:07] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][02.11.2025. 23:10] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 23:10] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 23:16] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][02.11.2025. 23:16] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][03.11.2025. 01:07] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][03.11.2025. 01:07] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][03.11.2025. 01:08] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][03.11.2025. 01:08] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][03.11.2025. 01:10] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][03.11.2025. 01:10] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][03.11.2025. 01:10] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][03.11.2025. 01:10] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][03.11.2025. 01:10] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][03.11.2025. 01:10] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][03.11.2025. 01:11] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][03.11.2025. 01:11] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][03.11.2025. 01:12] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][03.11.2025. 01:12] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][03.11.2025. 01:12] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][03.11.2025. 01:12] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][03.11.2025. 01:12] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][03.11.2025. 01:12] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][03.11.2025. 01:12] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][03.11.2025. 01:12] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][03.11.2025. 01:29] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][03.11.2025. 01:29] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][03.11.2025. 01:29] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][03.11.2025. 01:29] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][03.11.2025. 01:29] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][03.11.2025. 01:29] Projekat uspešno uklonjen iz Workspace-a.
+[GREŠKA][03.11.2025. 01:29] Projekat mora sadržati bar jednu prezentaciju ili slajd.
+[GREŠKA][03.11.2025. 01:29] Projekat mora sadržati bar jednu prezentaciju ili slajd.
+[OBAVEŠTENJE][03.11.2025. 01:30] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][03.11.2025. 01:30] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][03.11.2025. 01:31] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][03.11.2025. 01:31] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][03.11.2025. 01:44] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][03.11.2025. 01:44] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][03.11.2025. 01:44] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][03.11.2025. 01:44] Element uspešno dodat u projekat Untitled.
+[GRESKA][03.11.2025. 01:50] Workspace se ne može obrisati!
+[GRESKA][03.11.2025. 01:50] Workspace se ne može obrisati!
+[GRESKA][03.11.2025. 01:50] Workspace se ne može obrisati!
+[GRESKA][03.11.2025. 01:50] Workspace se ne može obrisati!
+[GRESKA][03.11.2025. 01:50] Workspace se ne može obrisati!
+[GRESKA][03.11.2025. 01:50] Workspace se ne može obrisati!
+[OBAVEŠTENJE][03.11.2025. 01:50] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][03.11.2025. 01:50] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][03.11.2025. 01:50] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][03.11.2025. 01:50] Projekat uspešno uklonjen iz Workspace-a.
+[GRESKA][03.11.2025. 01:54] Workspace se ne može obrisati!
+[GRESKA][03.11.2025. 01:54] Workspace se ne može obrisati!
+[OBAVEŠTENJE][03.11.2025. 01:54] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][03.11.2025. 01:54] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][03.11.2025. 01:54] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][03.11.2025. 01:54] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVESTENJE][03.11.2025. 01:54] Nije izabran nijedan čvor.
+[OBAVESTENJE][03.11.2025. 01:54] Nije izabran nijedan čvor.
+[OBAVESTENJE][03.11.2025. 01:54] Nije izabran nijedan čvor.
+[OBAVESTENJE][03.11.2025. 01:54] Nije izabran nijedan čvor.
+[OBAVESTENJE][03.11.2025. 01:54] Nije izabran nijedan čvor.
+[OBAVESTENJE][03.11.2025. 01:54] Nije izabran nijedan čvor.
+[OBAVESTENJE][03.11.2025. 01:54] Nije izabran nijedan čvor.
+[OBAVESTENJE][03.11.2025. 01:54] Nije izabran nijedan čvor.
+[GRESKA][03.11.2025. 01:54] Workspace se ne može obrisati!
+[GRESKA][03.11.2025. 01:54] Workspace se ne može obrisati!
+[OBAVEŠTENJE][03.11.2025. 01:54] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][03.11.2025. 01:54] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][03.11.2025. 01:54] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][03.11.2025. 01:54] Projekat uspešno uklonjen iz Workspace-a.
+[GREŠKA][03.11.2025. 01:57] Workspace se ne može obrisati.
+[GREŠKA][03.11.2025. 01:57] Workspace se ne može obrisati.
+[OBAVEŠTENJE][03.11.2025. 01:57] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][03.11.2025. 01:57] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][03.11.2025. 01:57] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][03.11.2025. 01:57] Projekat uspešno uklonjen iz Workspace-a.
+[GREŠKA][03.11.2025. 01:57] Workspace se ne može obrisati.
+[GREŠKA][03.11.2025. 01:57] Workspace se ne može obrisati.
+[GREŠKA][03.11.2025. 02:05] Workspace se ne može obrisati.
+[GREŠKA][03.11.2025. 02:05] Workspace se ne može obrisati.
+[OBAVEŠTENJE][03.11.2025. 02:05] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][03.11.2025. 02:05] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][03.11.2025. 02:05] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][03.11.2025. 02:05] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][03.11.2025. 02:05] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][03.11.2025. 02:05] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][03.11.2025. 02:05] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][03.11.2025. 02:05] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][03.11.2025. 02:05] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][03.11.2025. 02:05] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][03.11.2025. 20:09] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][03.11.2025. 20:09] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][03.11.2025. 20:09] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][03.11.2025. 20:09] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][03.11.2025. 20:09] Slajd uspešno dodat u prezentaciju Presentation88.
+[OBAVEŠTENJE][03.11.2025. 20:09] Slajd uspešno dodat u prezentaciju Presentation88.
+[OBAVEŠTENJE][03.11.2025. 20:11] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][03.11.2025. 20:11] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][03.11.2025. 20:11] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][03.11.2025. 20:11] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][03.11.2025. 20:16] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][03.11.2025. 20:16] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][03.11.2025. 20:16] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][03.11.2025. 20:16] Element uspešno dodat u projekat Untitled.
+[GREŠKA][03.11.2025. 20:16] Projekat mora sadržati bar jednu prezentaciju ili slajd.
+[GREŠKA][03.11.2025. 20:16] Projekat mora sadržati bar jednu prezentaciju ili slajd.
+[OBAVEŠTENJE][03.11.2025. 20:16] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][03.11.2025. 20:16] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][03.11.2025. 20:17] Slajd uspešno dodat u prezentaciju Presentation62.
+[OBAVEŠTENJE][03.11.2025. 20:17] Slajd uspešno dodat u prezentaciju Presentation62.
+[OBAVEŠTENJE][03.11.2025. 20:17] Slajd uspešno uklonjen iz prezentacije Presentation62.
+[OBAVEŠTENJE][03.11.2025. 20:17] Slajd uspešno uklonjen iz prezentacije Presentation62.
+[OBAVEŠTENJE][03.11.2025. 20:17] Slajd uspešno dodat u prezentaciju Presentation62.
+[OBAVEŠTENJE][03.11.2025. 20:17] Slajd uspešno dodat u prezentaciju Presentation62.
+[OBAVEŠTENJE][03.11.2025. 20:17] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][03.11.2025. 20:17] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][03.11.2025. 20:17] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][03.11.2025. 20:17] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][03.11.2025. 20:17] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][03.11.2025. 20:17] Element uspešno dodat u projekat Untitled.
+[GREŠKA][03.11.2025. 20:18] Projekat mora sadržati bar jednu prezentaciju ili slajd.
+[GREŠKA][03.11.2025. 20:18] Projekat mora sadržati bar jednu prezentaciju ili slajd.
+[OBAVEŠTENJE][03.11.2025. 20:18] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][03.11.2025. 20:18] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][03.11.2025. 20:18] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][03.11.2025. 20:18] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][03.11.2025. 20:18] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][03.11.2025. 20:18] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][03.11.2025. 20:18] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][03.11.2025. 20:18] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][03.11.2025. 20:18] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][03.11.2025. 20:18] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][03.11.2025. 20:19] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][03.11.2025. 20:19] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][03.11.2025. 20:21] Element uspešno uklonjen iz projekta Untitled.
+[OBAVEŠTENJE][03.11.2025. 20:21] Element uspešno uklonjen iz projekta Untitled.
+[GREŠKA][03.11.2025. 20:21] Workspace se ne može obrisati.
+[GREŠKA][03.11.2025. 20:21] Workspace se ne može obrisati.
+[OBAVEŠTENJE][03.11.2025. 20:21] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][03.11.2025. 20:21] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][03.11.2025. 20:21] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][03.11.2025. 20:21] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][03.11.2025. 20:21] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][03.11.2025. 20:21] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][03.11.2025. 20:21] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][03.11.2025. 20:21] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][03.11.2025. 20:21] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][03.11.2025. 20:21] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][03.11.2025. 20:21] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][03.11.2025. 20:21] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][03.11.2025. 20:22] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][03.11.2025. 20:22] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][03.11.2025. 20:22] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][03.11.2025. 20:22] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][03.11.2025. 20:22] Slajd uspešno dodat u prezentaciju Presentation44.
+[OBAVEŠTENJE][03.11.2025. 20:22] Slajd uspešno dodat u prezentaciju Presentation44.
+[OBAVEŠTENJE][03.11.2025. 20:22] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][03.11.2025. 20:22] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][03.11.2025. 20:22] Element uspešno uklonjen iz projekta Untitled.
+[OBAVEŠTENJE][03.11.2025. 20:22] Element uspešno uklonjen iz projekta Untitled.
+[OBAVEŠTENJE][03.11.2025. 20:22] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][03.11.2025. 20:22] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][03.11.2025. 20:22] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][03.11.2025. 20:22] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][03.11.2025. 20:22] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][03.11.2025. 20:22] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][03.11.2025. 20:22] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][03.11.2025. 20:22] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][03.11.2025. 20:22] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][03.11.2025. 20:22] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][03.11.2025. 20:23] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][03.11.2025. 20:23] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][03.11.2025. 20:23] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][03.11.2025. 20:23] Element uspešno dodat u projekat Untitled.
+[GREŠKA][03.11.2025. 20:23] Projekat mora sadržati bar jednu prezentaciju ili slajd.
+[GREŠKA][03.11.2025. 20:23] Projekat mora sadržati bar jednu prezentaciju ili slajd.
+[OBAVEŠTENJE][03.11.2025. 20:23] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][03.11.2025. 20:23] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][03.11.2025. 20:23] Element uspešno uklonjen iz projekta Untitled.
+[OBAVEŠTENJE][03.11.2025. 20:23] Element uspešno uklonjen iz projekta Untitled.
+[OBAVEŠTENJE][03.11.2025. 21:59] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][03.11.2025. 21:59] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][03.11.2025. 21:59] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][03.11.2025. 21:59] Element uspešno dodat u projekat Untitled.
+[GREŠKA][03.11.2025. 21:59] Projekat mora sadržati bar jednu prezentaciju ili slajd.
+[GREŠKA][03.11.2025. 21:59] Projekat mora sadržati bar jednu prezentaciju ili slajd.
+[OBAVEŠTENJE][03.11.2025. 21:59] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][03.11.2025. 21:59] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][03.11.2025. 21:59] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][03.11.2025. 21:59] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][03.11.2025. 21:59] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][03.11.2025. 21:59] Element uspešno dodat u projekat Untitled.
+[GREŠKA][03.11.2025. 21:59] Projekat mora sadržati bar jednu prezentaciju ili slajd.
+[GREŠKA][03.11.2025. 21:59] Projekat mora sadržati bar jednu prezentaciju ili slajd.
+[OBAVEŠTENJE][03.11.2025. 22:00] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][03.11.2025. 22:00] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][03.11.2025. 22:00] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][03.11.2025. 22:00] Projekat uspešno uklonjen iz Workspace-a.
+[GREŠKA][03.11.2025. 22:00] Workspace se ne može obrisati.
+[GREŠKA][03.11.2025. 22:00] Workspace se ne može obrisati.
+[GREŠKA][03.11.2025. 22:02] Workspace se ne može obrisati.
+[GREŠKA][03.11.2025. 22:02] Workspace se ne može obrisati.
+[GREŠKA][03.11.2025. 22:52] Workspace se ne može obrisati.
+[GREŠKA][03.11.2025. 22:52] Workspace se ne može obrisati.
+[OBAVEŠTENJE][03.11.2025. 23:00] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][03.11.2025. 23:00] Element uspešno dodat u projekat Untitled.
+[GREŠKA][03.11.2025. 23:00] Workspace se ne može obrisati.
+[GREŠKA][03.11.2025. 23:00] Workspace se ne može obrisati.
+[OBAVEŠTENJE][03.11.2025. 23:01] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][03.11.2025. 23:01] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][03.11.2025. 23:04] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][03.11.2025. 23:04] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][03.11.2025. 23:04] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][03.11.2025. 23:04] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][03.11.2025. 23:04] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][03.11.2025. 23:04] Projekat uspešno uklonjen iz Workspace-a.
+[GREŠKA][03.11.2025. 23:04] Workspace se ne može obrisati.
+[GREŠKA][03.11.2025. 23:04] Workspace se ne može obrisati.
+[GREŠKA][03.11.2025. 23:06] Workspace se ne može preimenovati.
+[GREŠKA][03.11.2025. 23:06] Workspace se ne može preimenovati.
+[GREŠKA][03.11.2025. 23:08] Workspace se ne može obrisati.
+[GREŠKA][03.11.2025. 23:08] Workspace se ne može obrisati.
+[GREŠKA][03.11.2025. 23:08] Workspace se ne može preimenovati.
+[GREŠKA][03.11.2025. 23:08] Workspace se ne može preimenovati.
+[OBAVEŠTENJE][03.11.2025. 23:08] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][03.11.2025. 23:08] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][03.11.2025. 23:09] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][03.11.2025. 23:09] Element uspešno dodat u projekat Untitled.
+[GREŠKA][03.11.2025. 23:11] Nadređeni čvor ne postoji, brisanje nije moguće.
+[GREŠKA][03.11.2025. 23:11] Nadređeni čvor ne postoji, brisanje nije moguće.
+[GREŠKA][03.11.2025. 23:18] Workspace se ne može obrisati.
+[GREŠKA][03.11.2025. 23:18] Workspace se ne može obrisati.
+[OBAVEŠTENJE][03.11.2025. 23:54] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][03.11.2025. 23:54] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][03.11.2025. 23:54] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][03.11.2025. 23:54] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][03.11.2025. 23:54] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][03.11.2025. 23:54] Projekat uspešno dodat u Workspace.
+[GREŠKA][03.11.2025. 23:54] Projekat mora sadržati bar jednu prezentaciju ili slajd.
+[GREŠKA][03.11.2025. 23:54] Projekat mora sadržati bar jednu prezentaciju ili slajd.
+[OBAVEŠTENJE][03.11.2025. 23:55] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][03.11.2025. 23:55] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][03.11.2025. 23:55] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][03.11.2025. 23:55] Projekat uspešno uklonjen iz Workspace-a.
+[GREŠKA][03.11.2025. 23:55] Workspace se ne može obrisati.
+[GREŠKA][03.11.2025. 23:55] Workspace se ne može obrisati.
+[OBAVEŠTENJE][03.11.2025. 23:59] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][03.11.2025. 23:59] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 00:01] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 00:01] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 00:04] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 00:04] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 00:04] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 00:04] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 00:07] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 00:07] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 00:07] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 00:07] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 00:07] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 00:07] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 00:08] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 00:08] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 00:08] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 00:08] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 00:08] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 00:08] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 00:10] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 00:10] Projekat uspešno uklonjen iz Workspace-a.
+[GREŠKA][04.11.2025. 00:10] Nijedan čvor nije selektovan.
+[GREŠKA][04.11.2025. 00:10] Nijedan čvor nije selektovan.
+[OBAVEŠTENJE][04.11.2025. 00:15] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 00:15] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 00:15] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 00:15] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 00:21] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 00:21] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 00:21] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 00:21] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 00:24] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 00:24] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 00:25] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 00:25] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 00:35] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 00:35] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 00:35] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 00:35] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 00:39] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 00:39] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 00:40] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 00:40] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 00:40] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 00:40] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 00:40] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 00:40] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 00:41] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 00:41] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 00:44] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 00:44] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 00:44] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 00:44] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 00:44] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 00:44] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 00:46] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 00:46] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 00:46] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 00:46] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 00:46] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 00:46] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 00:55] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 00:55] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 00:55] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 00:55] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 00:55] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 00:55] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 00:55] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 00:55] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 00:55] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 00:55] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 00:55] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 00:55] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 01:01] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 01:01] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 01:02] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 01:02] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 01:04] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 01:04] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 01:05] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 01:05] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 01:05] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 01:05] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 01:06] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 01:06] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 01:06] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 01:06] Element uspešno dodat u projekat Untitled.
+[GREŠKA][04.11.2025. 01:06] Projekat mora sadržati bar jednu prezentaciju ili slajd.
+[GREŠKA][04.11.2025. 01:06] Projekat mora sadržati bar jednu prezentaciju ili slajd.
+[OBAVEŠTENJE][04.11.2025. 01:06] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 01:06] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 01:08] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 01:08] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 01:09] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 01:09] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 01:09] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 01:09] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 01:10] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 01:10] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 01:10] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 01:10] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 01:10] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 01:10] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 01:10] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 01:10] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 01:12] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 01:12] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 01:12] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 01:12] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 01:12] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 01:12] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 01:12] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 01:12] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 01:17] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 01:17] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 01:17] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 01:17] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 01:17] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 01:17] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 01:17] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 01:17] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 01:17] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 01:17] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 01:20] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 01:20] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 01:20] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 01:20] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 01:20] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 01:20] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 01:20] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 01:20] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 01:20] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 01:20] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 01:30] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 01:30] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 01:30] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 01:30] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 01:39] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 01:39] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 01:45] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 01:45] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 01:45] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 01:45] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 01:47] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 01:47] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 01:47] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 01:47] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 01:47] Slajd uspešno dodat u prezentaciju Presentation63.
+[OBAVEŠTENJE][04.11.2025. 01:47] Slajd uspešno dodat u prezentaciju Presentation63.
+[OBAVEŠTENJE][04.11.2025. 01:47] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 01:47] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 01:47] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 01:47] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 01:47] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 01:47] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 01:48] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 01:48] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 01:48] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 01:48] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 01:48] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 01:48] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 01:48] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 01:48] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 01:48] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 01:48] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 01:48] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 01:48] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 01:50] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 01:50] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 01:50] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 01:50] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 01:50] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 01:50] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 01:50] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 01:50] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 01:51] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 01:51] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 01:54] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 01:54] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 01:54] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 01:54] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 01:58] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 01:58] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 01:58] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 01:58] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 01:58] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 01:58] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 01:58] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 01:58] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 01:58] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 01:58] Element uspešno dodat u projekat Untitled.
+[GREŠKA][04.11.2025. 01:59] Projekat mora sadržati bar jednu prezentaciju ili slajd.
+[GREŠKA][04.11.2025. 01:59] Projekat mora sadržati bar jednu prezentaciju ili slajd.
+[OBAVEŠTENJE][04.11.2025. 02:04] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 02:04] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 02:04] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 02:04] Element uspešno dodat u projekat Untitled.
+[GREŠKA][04.11.2025. 02:04] Projekat mora sadržati bar jednu prezentaciju ili slajd.
+[GREŠKA][04.11.2025. 02:04] Projekat mora sadržati bar jednu prezentaciju ili slajd.
+[OBAVEŠTENJE][04.11.2025. 02:09] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 02:09] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 02:09] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 02:09] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 02:09] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 02:09] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 02:09] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 02:09] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 02:09] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 02:09] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 02:10] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 02:10] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 02:10] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 02:10] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 02:17] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 02:17] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 02:17] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 02:17] Element uspešno dodat u projekat Untitled.
+[GREŠKA][04.11.2025. 02:18] Projekat mora sadržati bar jednu prezentaciju ili slajd.
+[GREŠKA][04.11.2025. 02:18] Projekat mora sadržati bar jednu prezentaciju ili slajd.
+[OBAVEŠTENJE][04.11.2025. 02:18] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 02:18] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 02:18] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 02:18] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 02:18] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 02:18] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 02:18] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 02:18] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 02:18] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 02:18] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 02:20] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 02:20] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 02:20] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 02:20] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 02:20] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 02:20] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 02:20] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 02:20] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 02:21] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 02:21] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 02:22] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 02:22] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 02:22] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 02:22] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 02:22] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 02:22] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 02:26] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 02:26] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 02:26] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 02:26] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 02:26] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 02:26] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 14:57] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 14:57] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 14:57] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 14:57] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 14:57] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 14:57] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 15:07] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 15:07] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 15:07] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 15:07] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 15:07] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 15:07] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 15:11] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 15:11] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 15:11] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 15:11] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 15:11] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 15:11] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 15:16] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 15:16] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 15:16] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 15:16] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 15:19] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 15:19] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 15:19] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 15:19] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 15:23] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 15:23] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 15:24] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 15:24] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 15:37] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 15:37] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 15:37] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 15:37] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 15:37] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 15:37] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 15:40] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 15:40] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 15:41] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 15:41] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 15:43] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 15:43] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 15:43] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 15:43] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 15:43] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 15:43] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 16:42] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 16:42] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 16:42] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 16:42] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 16:42] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 16:42] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 16:42] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 16:42] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 16:42] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 16:42] Element uspešno dodat u projekat Untitled.
+[GREŠKA][04.11.2025. 16:43] Projekat mora sadržati bar jednu prezentaciju ili slajd.
+[GREŠKA][04.11.2025. 16:43] Projekat mora sadržati bar jednu prezentaciju ili slajd.
+[OBAVEŠTENJE][04.11.2025. 16:59] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 16:59] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 16:59] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 16:59] Element uspešno dodat u projekat Untitled.
+[GREŠKA][04.11.2025. 16:59] Projekat mora sadržati bar jednu prezentaciju ili slajd.
+[GREŠKA][04.11.2025. 16:59] Projekat mora sadržati bar jednu prezentaciju ili slajd.
+[OBAVEŠTENJE][04.11.2025. 16:59] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 16:59] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 16:59] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 16:59] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 17:04] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 17:04] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 17:04] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 17:04] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 17:04] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 17:04] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 17:06] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 17:06] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 17:06] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 17:06] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 17:09] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 17:09] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 17:09] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 17:09] Element uspešno dodat u projekat Untitled.
+[GREŠKA][04.11.2025. 17:10] Projekat mora sadržati bar jednu prezentaciju ili slajd.
+[GREŠKA][04.11.2025. 17:10] Projekat mora sadržati bar jednu prezentaciju ili slajd.
+[OBAVEŠTENJE][04.11.2025. 17:10] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 17:10] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 17:12] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 17:12] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 17:13] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 17:13] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 17:14] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 17:14] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 17:15] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 17:15] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 17:15] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 17:15] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 17:15] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 17:15] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 17:15] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 17:15] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 17:17] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 17:17] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 17:17] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 17:17] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 17:17] Slajd uspešno dodat u prezentaciju Presentation91.
+[OBAVEŠTENJE][04.11.2025. 17:17] Slajd uspešno dodat u prezentaciju Presentation91.
+[OBAVEŠTENJE][04.11.2025. 17:17] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 17:17] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 17:17] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 17:17] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 17:20] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 17:20] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 17:20] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 17:20] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 17:20] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 17:20] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 17:22] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 17:22] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 17:22] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 17:22] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 17:22] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 17:22] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 17:22] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 17:22] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 17:22] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 17:22] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 17:22] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 17:22] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 17:24] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 17:24] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 17:24] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 17:24] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 17:25] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 17:25] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 17:26] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 17:26] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 17:27] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 17:27] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 17:27] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 17:27] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][04.11.2025. 23:02] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 23:02] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][04.11.2025. 23:02] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 23:02] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][04.11.2025. 23:02] Slajd uspešno dodat u prezentaciju Presentation81.
+[OBAVEŠTENJE][04.11.2025. 23:02] Slajd uspešno dodat u prezentaciju Presentation81.
+[OBAVEŠTENJE][05.11.2025. 00:16] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][05.11.2025. 00:16] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][05.11.2025. 00:16] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][05.11.2025. 00:16] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][05.11.2025. 00:17] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][05.11.2025. 00:17] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][05.11.2025. 00:17] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][05.11.2025. 00:17] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][05.11.2025. 00:17] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][05.11.2025. 00:17] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 12:52] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 12:52] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 12:52] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 12:52] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 12:52] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][06.11.2025. 12:52] Projekat uspešno uklonjen iz Workspace-a.
+[GREŠKA][06.11.2025. 12:53] Nijedan čvor nije selektovan.
+[GREŠKA][06.11.2025. 12:53] Nijedan čvor nije selektovan.
+[OBAVEŠTENJE][06.11.2025. 12:53] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 12:53] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 12:53] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 12:53] Element uspešno dodat u projekat Untitled.
+[GREŠKA][06.11.2025. 12:53] Projekat mora sadržati bar jednu prezentaciju ili slajd.
+[GREŠKA][06.11.2025. 12:53] Projekat mora sadržati bar jednu prezentaciju ili slajd.
+[OBAVEŠTENJE][06.11.2025. 13:00] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 13:00] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 13:00] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 13:00] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 13:00] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 13:00] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 13:01] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 13:01] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 13:01] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 13:01] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 13:01] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 13:01] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 13:03] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 13:03] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 13:03] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 13:03] Element uspešno dodat u projekat Untitled.
+[GREŠKA][06.11.2025. 13:07] Workspace se ne može preimenovati.
+[GREŠKA][06.11.2025. 13:07] Workspace se ne može preimenovati.
+[GREŠKA][06.11.2025. 13:14] Projekat mora sadržati bar jednu prezentaciju ili slajd.
+[GREŠKA][06.11.2025. 13:14] Projekat mora sadržati bar jednu prezentaciju ili slajd.
+[OBAVEŠTENJE][06.11.2025. 13:17] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 13:17] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 13:17] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 13:17] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 13:17] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 13:17] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 13:17] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 13:17] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 13:17] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][06.11.2025. 13:17] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][06.11.2025. 13:19] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 13:19] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 13:19] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 13:19] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 13:19] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 13:19] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 13:19] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 13:19] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 13:19] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 13:19] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 13:19] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 13:19] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 13:19] Element uspešno uklonjen iz projekta Untitled.
+[OBAVEŠTENJE][06.11.2025. 13:19] Element uspešno uklonjen iz projekta Untitled.
+[OBAVEŠTENJE][06.11.2025. 13:19] Element uspešno uklonjen iz projekta Untitled.
+[OBAVEŠTENJE][06.11.2025. 13:19] Element uspešno uklonjen iz projekta Untitled.
+[OBAVEŠTENJE][06.11.2025. 13:19] Element uspešno uklonjen iz projekta Untitled.
+[OBAVEŠTENJE][06.11.2025. 13:19] Element uspešno uklonjen iz projekta Untitled.
+[GREŠKA][06.11.2025. 13:19] Projekat mora sadržati bar jednu prezentaciju ili slajd.
+[GREŠKA][06.11.2025. 13:19] Projekat mora sadržati bar jednu prezentaciju ili slajd.
+[OBAVEŠTENJE][06.11.2025. 13:19] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][06.11.2025. 13:19] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][06.11.2025. 13:20] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][06.11.2025. 13:20] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][06.11.2025. 13:20] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 13:20] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 13:20] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 13:20] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 13:20] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 13:20] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 13:20] Element uspešno uklonjen iz projekta Untitled.
+[OBAVEŠTENJE][06.11.2025. 13:20] Element uspešno uklonjen iz projekta Untitled.
+[OBAVEŠTENJE][06.11.2025. 13:22] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 13:22] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 13:22] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 13:22] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 13:22] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][06.11.2025. 13:22] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][06.11.2025. 13:24] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 13:24] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 13:24] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 13:24] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 13:25] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 13:25] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 13:27] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 13:27] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 13:27] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 13:27] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 13:28] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][06.11.2025. 13:28] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][06.11.2025. 13:29] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 13:29] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 13:29] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 13:29] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 13:29] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][06.11.2025. 13:29] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][06.11.2025. 13:30] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 13:30] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 13:30] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 13:30] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 13:30] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][06.11.2025. 13:30] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][06.11.2025. 13:31] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 13:31] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 13:31] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][06.11.2025. 13:31] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][06.11.2025. 13:33] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 13:33] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 13:33] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 13:33] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 13:33] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][06.11.2025. 13:33] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][06.11.2025. 13:46] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 13:46] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 13:46] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 13:46] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 13:46] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 13:46] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 13:46] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][06.11.2025. 13:46] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][06.11.2025. 13:48] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 13:48] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 13:48] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 13:48] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 13:48] Slajd uspešno dodat u prezentaciju Presentation55.
+[OBAVEŠTENJE][06.11.2025. 13:48] Slajd uspešno dodat u prezentaciju Presentation55.
+[OBAVEŠTENJE][06.11.2025. 13:48] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 13:48] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 13:48] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 13:48] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 13:48] Element uspešno uklonjen iz projekta Untitled.
+[OBAVEŠTENJE][06.11.2025. 13:48] Element uspešno uklonjen iz projekta Untitled.
+[OBAVEŠTENJE][06.11.2025. 13:48] Element uspešno uklonjen iz projekta Untitled.
+[OBAVEŠTENJE][06.11.2025. 13:48] Element uspešno uklonjen iz projekta Untitled.
+[GREŠKA][06.11.2025. 13:49] Projekat mora sadržati bar jednu prezentaciju ili slajd.
+[GREŠKA][06.11.2025. 13:49] Projekat mora sadržati bar jednu prezentaciju ili slajd.
+[OBAVEŠTENJE][06.11.2025. 13:49] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 13:49] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 13:49] Element uspešno uklonjen iz projekta Untitled.
+[OBAVEŠTENJE][06.11.2025. 13:49] Element uspešno uklonjen iz projekta Untitled.
+[OBAVEŠTENJE][06.11.2025. 13:52] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 13:52] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 13:52] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 13:52] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 13:52] Slajd uspešno dodat u prezentaciju Presentation72.
+[OBAVEŠTENJE][06.11.2025. 13:52] Slajd uspešno dodat u prezentaciju Presentation72.
+[OBAVEŠTENJE][06.11.2025. 13:52] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 13:52] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 13:52] Element uspešno uklonjen iz projekta Untitled.
+[OBAVEŠTENJE][06.11.2025. 13:52] Element uspešno uklonjen iz projekta Untitled.
+[GREŠKA][06.11.2025. 13:53] Projekat mora sadržati bar jednu prezentaciju ili slajd.
+[GREŠKA][06.11.2025. 13:53] Projekat mora sadržati bar jednu prezentaciju ili slajd.
+[OBAVEŠTENJE][06.11.2025. 14:04] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 14:04] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 14:04] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 14:04] Element uspešno dodat u projekat Untitled.
+[GREŠKA][06.11.2025. 14:05] Mora da ostane bar jedna prezentacija u projektu.
+[GREŠKA][06.11.2025. 14:05] Mora da ostane bar jedna prezentacija u projektu.
+[OBAVEŠTENJE][06.11.2025. 14:05] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][06.11.2025. 14:05] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][06.11.2025. 14:20] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 14:20] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 14:20] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 14:20] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 14:20] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][06.11.2025. 14:20] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][06.11.2025. 14:22] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 14:22] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 14:22] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 14:22] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 14:23] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][06.11.2025. 14:23] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][06.11.2025. 14:27] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 14:27] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 14:27] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 14:27] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 14:27] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][06.11.2025. 14:27] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][06.11.2025. 14:29] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 14:29] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 14:29] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 14:29] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 14:29] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 14:29] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 14:29] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][06.11.2025. 14:29] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][06.11.2025. 14:31] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 14:31] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 14:31] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 14:31] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 14:31] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][06.11.2025. 14:31] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][06.11.2025. 14:31] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 14:31] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 14:31] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 14:31] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 14:34] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 14:34] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 14:34] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 14:34] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 14:34] Slajd uspešno dodat u prezentaciju Presentation18.
+[OBAVEŠTENJE][06.11.2025. 14:34] Slajd uspešno dodat u prezentaciju Presentation18.
+[OBAVEŠTENJE][06.11.2025. 14:34] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][06.11.2025. 14:34] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][06.11.2025. 14:41] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 14:41] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 14:41] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 14:41] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 14:43] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 14:43] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 14:43] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 14:43] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 14:43] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 14:43] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 14:43] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 14:43] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 14:44] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 14:44] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 14:51] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 14:51] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 14:52] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 14:52] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 14:58] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 14:58] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 14:58] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 14:58] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 14:59] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 14:59] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 14:59] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 14:59] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 15:01] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 15:01] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 15:01] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 15:01] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 15:11] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 15:11] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 15:11] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 15:11] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 15:18] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 15:18] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 15:18] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 15:18] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 15:22] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 15:22] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 15:22] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 15:22] Element uspešno dodat u projekat Untitled.
+[GREŠKA][06.11.2025. 15:22] Mora da ostane bar jedna prezentacija u projektu.
+[GREŠKA][06.11.2025. 15:22] Mora da ostane bar jedna prezentacija u projektu.
+[OBAVEŠTENJE][06.11.2025. 15:23] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 15:23] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 15:24] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 15:24] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 15:34] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 15:34] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 15:34] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 15:34] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 15:39] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 15:39] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 15:39] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 15:39] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 15:43] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 15:43] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 15:43] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 15:43] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 15:47] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 15:47] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 15:47] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 15:47] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 21:07] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 21:07] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 21:07] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 21:07] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 21:07] Slajd uspešno dodat u prezentaciju Presentation46.
+[OBAVEŠTENJE][06.11.2025. 21:07] Slajd uspešno dodat u prezentaciju Presentation46.
+[OBAVEŠTENJE][06.11.2025. 21:07] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 21:07] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 18:00] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 18:00] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 18:00] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 18:00] Element uspešno dodat u projekat Untitled.
+[GREŠKA][06.11.2025. 18:01] Mora da ostane bar jedna prezentacija u projektu.
+[GREŠKA][06.11.2025. 18:01] Mora da ostane bar jedna prezentacija u projektu.
+[OBAVEŠTENJE][06.11.2025. 18:02] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 18:02] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 18:02] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 18:02] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 18:02] Element uspešno uklonjen iz projekta Untitled.
+[OBAVEŠTENJE][06.11.2025. 18:02] Element uspešno uklonjen iz projekta Untitled.
+[OBAVEŠTENJE][06.11.2025. 18:27] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 18:27] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 18:27] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 18:27] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 18:28] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 18:28] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 18:28] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 18:28] Element uspešno dodat u projekat Untitled.
+[OBAVEŠTENJE][06.11.2025. 19:53] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 19:53] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 19:53] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 19:53] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 20:09] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 20:09] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 20:09] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 20:09] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 20:24] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 20:24] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 20:24] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 20:24] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 20:24] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][06.11.2025. 20:24] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][06.11.2025. 20:24] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][06.11.2025. 20:24] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][06.11.2025. 20:24] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][06.11.2025. 20:24] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][06.11.2025. 20:24] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][06.11.2025. 20:24] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][06.11.2025. 20:26] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 20:26] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 20:27] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][06.11.2025. 20:27] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][06.11.2025. 20:27] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][06.11.2025. 20:27] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][06.11.2025. 20:27] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][06.11.2025. 20:27] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][06.11.2025. 20:29] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 20:29] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 20:29] Element uspešno dodat u projekat Projekat 1.
+[OBAVEŠTENJE][06.11.2025. 20:29] Element uspešno dodat u projekat Projekat 1.
+[OBAVEŠTENJE][06.11.2025. 20:29] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][06.11.2025. 20:29] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][06.11.2025. 20:30] Element uspešno dodat u projekat Projekat 1.
+[OBAVEŠTENJE][06.11.2025. 20:30] Element uspešno dodat u projekat Projekat 1.
+[OBAVEŠTENJE][06.11.2025. 20:30] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][06.11.2025. 20:30] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][06.11.2025. 20:30] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 20:30] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 20:30] Element uspešno dodat u projekat Projekat 2.
+[OBAVEŠTENJE][06.11.2025. 20:30] Element uspešno dodat u projekat Projekat 2.
+[OBAVEŠTENJE][06.11.2025. 21:04] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 21:04] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 21:04] Element uspešno dodat u projekat Projekat 1.
+[OBAVEŠTENJE][06.11.2025. 21:04] Element uspešno dodat u projekat Projekat 1.
+[OBAVEŠTENJE][06.11.2025. 21:05] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 21:05] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 21:05] Element uspešno dodat u projekat Projekat 1.
+[OBAVEŠTENJE][06.11.2025. 21:05] Element uspešno dodat u projekat Projekat 1.
+[OBAVEŠTENJE][06.11.2025. 21:17] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 21:17] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 21:17] Element uspešno dodat u projekat Projekat 1.
+[OBAVEŠTENJE][06.11.2025. 21:17] Element uspešno dodat u projekat Projekat 1.
+[OBAVEŠTENJE][06.11.2025. 21:17] Element uspešno dodat u projekat Projekat 1.
+[OBAVEŠTENJE][06.11.2025. 21:17] Element uspešno dodat u projekat Projekat 1.
+[OBAVEŠTENJE][06.11.2025. 21:17] Element uspešno uklonjen iz projekta Projekat 1.
+[OBAVEŠTENJE][06.11.2025. 21:17] Element uspešno uklonjen iz projekta Projekat 1.
+[GREŠKA][06.11.2025. 21:17] Mora da ostane bar jedna prezentacija u projektu.
+[GREŠKA][06.11.2025. 21:17] Mora da ostane bar jedna prezentacija u projektu.
+[OBAVEŠTENJE][06.11.2025. 21:19] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 21:19] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 21:19] Element uspešno dodat u projekat Projekat 1.
+[OBAVEŠTENJE][06.11.2025. 21:19] Element uspešno dodat u projekat Projekat 1.
+[OBAVEŠTENJE][06.11.2025. 21:19] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][06.11.2025. 21:19] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][06.11.2025. 21:25] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 21:25] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 21:25] Element uspešno dodat u projekat Projekat 1.
+[OBAVEŠTENJE][06.11.2025. 21:25] Element uspešno dodat u projekat Projekat 1.
+[OBAVEŠTENJE][06.11.2025. 21:25] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 21:25] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 21:25] Element uspešno dodat u projekat Projekat 1.
+[OBAVEŠTENJE][06.11.2025. 21:25] Element uspešno dodat u projekat Projekat 1.
+[OBAVEŠTENJE][06.11.2025. 21:25] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][06.11.2025. 21:25] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][06.11.2025. 21:26] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 21:26] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 21:26] Element uspešno dodat u projekat Projekat 1.
+[OBAVEŠTENJE][06.11.2025. 21:26] Element uspešno dodat u projekat Projekat 1.
+[OBAVEŠTENJE][06.11.2025. 21:29] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 21:29] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 21:29] Element uspešno dodat u projekat Projekat 1.
+[OBAVEŠTENJE][06.11.2025. 21:29] Element uspešno dodat u projekat Projekat 1.
+[OBAVEŠTENJE][06.11.2025. 21:29] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][06.11.2025. 21:29] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][06.11.2025. 21:29] Element uspešno dodat u projekat Projekat 1.
+[OBAVEŠTENJE][06.11.2025. 21:29] Element uspešno dodat u projekat Projekat 1.
+[OBAVEŠTENJE][06.11.2025. 21:30] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 21:30] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 21:31] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 21:31] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 21:32] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 21:32] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 21:32] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][06.11.2025. 21:32] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][06.11.2025. 21:35] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 21:35] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][06.11.2025. 21:35] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][06.11.2025. 21:35] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][06.11.2025. 21:35] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][06.11.2025. 21:35] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 00:16] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 00:16] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 00:16] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 00:16] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 00:16] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 00:16] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 00:16] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 00:16] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 00:17] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 00:17] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 00:17] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 00:17] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 00:24] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 00:24] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 00:24] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 00:24] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 00:24] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 00:24] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 00:24] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 00:24] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 00:25] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 00:25] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 00:25] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 00:25] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 00:25] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 00:25] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 00:25] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 00:25] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 00:25] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 00:25] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 00:29] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 00:29] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 00:29] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 00:29] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 00:29] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 00:29] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 00:29] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 00:29] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 00:31] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 00:31] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 00:31] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 00:31] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 00:31] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 00:31] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 00:31] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 00:31] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 00:31] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 00:31] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 00:31] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 00:31] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 00:32] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 00:32] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 00:32] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 00:32] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 00:32] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 00:32] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 00:32] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 00:32] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 00:32] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 00:32] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 00:34] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 00:34] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 00:34] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 00:34] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 00:34] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 00:34] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 00:34] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 00:34] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 00:37] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 00:37] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 00:37] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 00:37] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 00:37] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 00:37] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 00:37] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 00:37] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 00:37] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 00:37] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 00:37] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 00:37] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 00:37] Element uspešno dodat u projekat Project 2.
+[OBAVEŠTENJE][08.11.2025. 00:37] Element uspešno dodat u projekat Project 2.
+[OBAVEŠTENJE][08.11.2025. 00:38] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 00:38] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 00:38] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 00:38] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 00:38] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 00:38] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 00:44] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 00:44] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 00:44] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 00:44] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 00:44] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 00:44] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 00:44] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 00:44] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 00:44] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 00:44] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 00:44] Element uspešno dodat u projekat Project 3.
+[OBAVEŠTENJE][08.11.2025. 00:44] Element uspešno dodat u projekat Project 3.
+[OBAVEŠTENJE][08.11.2025. 00:44] Element uspešno dodat u projekat Project 4.
+[OBAVEŠTENJE][08.11.2025. 00:44] Element uspešno dodat u projekat Project 4.
+[OBAVEŠTENJE][08.11.2025. 00:44] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 00:44] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 00:45] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 00:45] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 00:45] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 00:45] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 00:45] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 00:45] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 00:47] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 00:47] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 00:47] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 00:47] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 00:47] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 00:47] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 00:47] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 00:47] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 00:47] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 00:47] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 00:47] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 00:47] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 00:47] Element uspešno dodat u projekat Project 2.
+[OBAVEŠTENJE][08.11.2025. 00:47] Element uspešno dodat u projekat Project 2.
+[OBAVEŠTENJE][08.11.2025. 00:47] Element uspešno dodat u projekat Project 2.
+[OBAVEŠTENJE][08.11.2025. 00:47] Element uspešno dodat u projekat Project 2.
+[OBAVEŠTENJE][08.11.2025. 00:48] Slajd uspešno dodat u prezentaciju Presentation 4.
+[OBAVEŠTENJE][08.11.2025. 00:48] Slajd uspešno dodat u prezentaciju Presentation 4.
+[OBAVEŠTENJE][08.11.2025. 00:48] Slajd uspešno dodat u prezentaciju Presentation 4.
+[OBAVEŠTENJE][08.11.2025. 00:48] Slajd uspešno dodat u prezentaciju Presentation 4.
+[OBAVEŠTENJE][08.11.2025. 00:51] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 00:51] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 00:51] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 00:51] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 00:51] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 00:51] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 00:51] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 00:51] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 00:51] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 00:51] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 00:51] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 00:51] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 00:55] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 00:55] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 00:55] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 00:55] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 00:55] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 00:55] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 00:55] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 00:55] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 00:56] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 00:56] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 00:56] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 00:56] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 00:58] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 00:58] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 00:58] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 00:58] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 00:58] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 00:58] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 00:58] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 00:58] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 00:58] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 00:58] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 01:00] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 01:00] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 01:00] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 01:00] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 01:00] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 01:00] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 01:00] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 01:00] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 01:00] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 01:00] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 01:02] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 01:02] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 01:04] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 01:04] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 01:04] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 01:04] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 01:04] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 01:04] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 01:04] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 01:04] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 01:05] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 01:05] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 01:05] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 01:05] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 01:05] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 01:05] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 01:05] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 01:05] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 01:06] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 01:06] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 01:09] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 01:09] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 01:09] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 01:09] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 01:09] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 01:09] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 01:09] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 01:09] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 01:09] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 01:09] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 01:10] Slajd uspešno uklonjen iz prezentacije Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 01:10] Slajd uspešno uklonjen iz prezentacije Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 01:12] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 01:12] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 01:12] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 01:12] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 01:12] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 01:12] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 01:12] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 01:12] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.11.2025. 01:14] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 01:14] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 01:14] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 01:14] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 01:15] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 01:15] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 01:15] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 01:15] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 19:12] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 19:12] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 19:13] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 19:13] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 19:13] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 19:13] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 19:13] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 19:13] Element uspešno dodat u projekat Project 1.
+[GREŠKA][08.11.2025. 19:13] Čvor sa imenom 'Presentation 2' već postoji u ovom direktorijumu.
+[GREŠKA][08.11.2025. 19:13] Čvor sa imenom 'Presentation 2' već postoji u ovom direktorijumu.
+[OBAVEŠTENJE][08.11.2025. 19:14] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 19:14] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 19:14] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 19:14] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 19:14] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 19:14] Element uspešno dodat u projekat Project 1.
+[GREŠKA][08.11.2025. 19:14] Čvor sa imenom 'Presentation 1' već postoji u ovom direktorijumu.
+[GREŠKA][08.11.2025. 19:14] Čvor sa imenom 'Presentation 1' već postoji u ovom direktorijumu.
+[OBAVEŠTENJE][08.11.2025. 19:23] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 19:23] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 19:32] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 19:32] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 19:35] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 19:35] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 19:53] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 19:53] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 19:53] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 19:53] Projekat uspešno dodat u Workspace.
+[GREŠKA][08.11.2025. 19:53] Čvor sa imenom 'Project 2' već postoji u ovom direktorijumu.
+[GREŠKA][08.11.2025. 19:53] Čvor sa imenom 'Project 2' već postoji u ovom direktorijumu.
+[OBAVEŠTENJE][08.11.2025. 19:55] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 19:55] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 19:56] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 19:56] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 20:13] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 20:13] Projekat uspešno dodat u Workspace.
+[GREŠKA][08.11.2025. 20:18] Workspace se ne može preimenovati.
+[GREŠKA][08.11.2025. 20:18] Workspace se ne može preimenovati.
+[GREŠKA][08.11.2025. 20:19] Workspace se ne može preimenovati.
+[GREŠKA][08.11.2025. 20:19] Workspace se ne može preimenovati.
+[GREŠKA][08.11.2025. 20:23] Workspace se ne može preimenovati.
+[GREŠKA][08.11.2025. 20:23] Workspace se ne može preimenovati.
+[OBAVEŠTENJE][08.11.2025. 20:23] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 20:23] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 20:23] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 20:23] Projekat uspešno dodat u Workspace.
+[GREŠKA][08.11.2025. 20:23] Čvor sa imenom 'Project 1' već postoji u ovom direktorijumu.
+[GREŠKA][08.11.2025. 20:23] Čvor sa imenom 'Project 1' već postoji u ovom direktorijumu.
+[OBAVEŠTENJE][08.11.2025. 20:34] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 20:34] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 20:34] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 20:34] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 20:47] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 20:47] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 20:47] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 20:47] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 20:47] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 20:47] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 20:47] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 20:47] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 20:57] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 20:57] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 20:57] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 20:57] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 20:57] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 20:57] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 20:59] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 20:59] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 21:00] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 21:00] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 21:00] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 21:00] Element uspešno dodat u projekat Project 1.
+[GREŠKA][08.11.2025. 21:00] Čvor sa imenom 'Slide 1' već postoji u ovom direktorijumu.
+[GREŠKA][08.11.2025. 21:00] Čvor sa imenom 'Slide 1' već postoji u ovom direktorijumu.
+[GREŠKA][08.11.2025. 21:03] Workspace se ne može obrisati.
+[GREŠKA][08.11.2025. 21:03] Workspace se ne može obrisati.
+[OBAVEŠTENJE][08.11.2025. 21:04] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 21:04] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 21:04] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 21:04] Element uspešno dodat u projekat Project 1.
+[GREŠKA][08.11.2025. 21:07] Nijedan čvor nije selektovan.
+[GREŠKA][08.11.2025. 21:07] Nijedan čvor nije selektovan.
+[GREŠKA][08.11.2025. 21:08] Nijedan čvor nije selektovan.
+[GREŠKA][08.11.2025. 21:08] Nijedan čvor nije selektovan.
+[OBAVEŠTENJE][08.11.2025. 21:16] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 21:16] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 21:16] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 21:16] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 21:21] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 21:21] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 21:21] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 21:21] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 21:21] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 21:21] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 21:22] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 21:22] Element uspešno dodat u projekat Project 1.
+[GREŠKA][08.11.2025. 21:22] Čvor sa imenom 'Presentation 2' već postoji u ovom direktorijumu.
+[GREŠKA][08.11.2025. 21:22] Čvor sa imenom 'Presentation 2' već postoji u ovom direktorijumu.
+[OBAVEŠTENJE][08.11.2025. 21:24] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 21:24] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 21:25] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 21:25] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 21:25] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 21:25] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 21:25] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 21:25] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 21:29] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 21:29] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 21:29] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 21:29] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 21:30] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 21:30] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 21:30] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 21:30] Element uspešno dodat u projekat Project 1.
+[GREŠKA][08.11.2025. 21:30] Autor se može menjati samo za projekat.
+[GREŠKA][08.11.2025. 21:30] Autor se može menjati samo za projekat.
+[OBAVEŠTENJE][08.11.2025. 21:32] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 21:32] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 21:33] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 21:33] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 21:33] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 21:33] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 21:33] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 21:33] Element uspešno dodat u projekat Project 1.
+[GREŠKA][08.11.2025. 21:33] Čvor sa imenom 'Presentation 0' već postoji u ovom direktorijumu.
+[GREŠKA][08.11.2025. 21:33] Čvor sa imenom 'Presentation 0' već postoji u ovom direktorijumu.
+[OBAVEŠTENJE][08.11.2025. 21:35] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 21:35] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 21:35] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 21:35] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 21:35] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 21:35] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 21:35] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 21:35] Element uspešno dodat u projekat Project 1.
+[GREŠKA][08.11.2025. 21:35] Čvor sa imenom 'Presentation 2' već postoji u ovom direktorijumu.
+[GREŠKA][08.11.2025. 21:35] Čvor sa imenom 'Presentation 2' već postoji u ovom direktorijumu.
+[GREŠKA][08.11.2025. 21:36] Workspace se ne može obrisati.
+[GREŠKA][08.11.2025. 21:36] Workspace se ne može obrisati.
+[OBAVEŠTENJE][08.11.2025. 21:37] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 21:37] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.11.2025. 21:37] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 21:37] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 21:37] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.11.2025. 21:37] Element uspešno dodat u projekat Project 1.
+[GREŠKA][08.11.2025. 21:37] Autor se može menjati samo za projekat.
+[GREŠKA][08.11.2025. 21:37] Autor se može menjati samo za projekat.
+[OBAVEŠTENJE][19.11.2025. 21:08] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][19.11.2025. 21:08] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][19.11.2025. 21:08] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][19.11.2025. 21:08] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][19.11.2025. 21:08] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][19.11.2025. 21:08] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][19.11.2025. 21:08] Slajd uspešno dodat u prezentaciju Presentation 2.
+[OBAVEŠTENJE][19.11.2025. 21:08] Slajd uspešno dodat u prezentaciju Presentation 2.
+[OBAVEŠTENJE][19.11.2025. 21:08] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][19.11.2025. 21:08] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][19.11.2025. 21:09] Element uspešno dodat u projekat Project 2.
+[OBAVEŠTENJE][19.11.2025. 21:09] Element uspešno dodat u projekat Project 2.
+[OBAVEŠTENJE][19.11.2025. 21:09] Element uspešno dodat u projekat Project 2.
+[OBAVEŠTENJE][19.11.2025. 21:09] Element uspešno dodat u projekat Project 2.
+[OBAVEŠTENJE][19.11.2025. 21:09] Element uspešno uklonjen iz projekta Project 2.
+[OBAVEŠTENJE][19.11.2025. 21:09] Element uspešno uklonjen iz projekta Project 2.
+[GREŠKA][19.11.2025. 21:09] Workspace se ne može obrisati.
+[GREŠKA][19.11.2025. 21:09] Workspace se ne može obrisati.
+[GREŠKA][19.11.2025. 21:09] Autor se može menjati samo za projekat.
+[GREŠKA][19.11.2025. 21:09] Autor se može menjati samo za projekat.
+[GREŠKA][19.11.2025. 21:09] Workspace se ne može obrisati.
+[GREŠKA][19.11.2025. 21:09] Workspace se ne može obrisati.
+[GREŠKA][19.11.2025. 21:09] Workspace se ne može preimenovati.
+[GREŠKA][19.11.2025. 21:09] Workspace se ne može preimenovati.
+[OBAVEŠTENJE][19.11.2025. 21:21] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][19.11.2025. 21:21] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][19.11.2025. 21:21] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][19.11.2025. 21:21] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][19.11.2025. 21:35] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][19.11.2025. 21:35] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][19.11.2025. 21:35] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][19.11.2025. 21:35] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][19.11.2025. 21:35] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][19.11.2025. 21:35] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][19.11.2025. 21:35] Slajd uspešno dodat u prezentaciju Presentation 2.
+[OBAVEŠTENJE][19.11.2025. 21:35] Slajd uspešno dodat u prezentaciju Presentation 2.
+[OBAVEŠTENJE][19.11.2025. 21:35] Slajd uspešno dodat u prezentaciju Presentation 2.
+[OBAVEŠTENJE][19.11.2025. 21:35] Slajd uspešno dodat u prezentaciju Presentation 2.
+[OBAVEŠTENJE][19.11.2025. 21:35] Slajd uspešno dodat u prezentaciju Presentation 2.
+[OBAVEŠTENJE][19.11.2025. 21:35] Slajd uspešno dodat u prezentaciju Presentation 2.
+[OBAVEŠTENJE][19.11.2025. 21:36] Slajd uspešno dodat u prezentaciju Presentation 2.
+[OBAVEŠTENJE][19.11.2025. 21:36] Slajd uspešno dodat u prezentaciju Presentation 2.
+[GREŠKA][20.11.2025. 12:39] Workspace se ne može obrisati.
+[GREŠKA][20.11.2025. 12:39] Workspace se ne može obrisati.
+[GREŠKA][07.12.2025. 17:44] Workspace se ne može obrisati.
+[GREŠKA][07.12.2025. 17:44] Workspace se ne može obrisati.
+[OBAVEŠTENJE][07.12.2025. 17:44] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][07.12.2025. 17:44] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][07.12.2025. 17:45] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][07.12.2025. 17:45] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][07.12.2025. 17:45] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][07.12.2025. 17:45] Slajd uspešno dodat u prezentaciju Presentation 1.
+[GREŠKA][07.12.2025. 20:25] Autor se može menjati samo za projekat.
+[GREŠKA][07.12.2025. 20:25] Autor se može menjati samo za projekat.
+[OBAVEŠTENJE][07.12.2025. 20:25] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][07.12.2025. 20:25] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][07.12.2025. 20:26] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][07.12.2025. 20:26] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][07.12.2025. 20:26] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][07.12.2025. 20:26] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.12.2025. 19:12] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.12.2025. 19:12] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][08.12.2025. 19:12] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.12.2025. 19:12] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][08.12.2025. 19:12] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][08.12.2025. 19:12] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][25.12.2025. 19:10] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][25.12.2025. 19:10] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][25.12.2025. 19:11] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][25.12.2025. 19:11] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][25.12.2025. 19:11] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][25.12.2025. 19:11] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][09.12.2025. 16:34] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][09.12.2025. 16:34] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][09.12.2025. 16:34] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][09.12.2025. 16:34] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][09.12.2025. 16:34] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][09.12.2025. 16:34] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][09.12.2025. 16:44] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][09.12.2025. 16:44] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][09.12.2025. 16:44] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][09.12.2025. 16:44] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][09.12.2025. 16:44] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][09.12.2025. 16:44] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][09.12.2025. 16:51] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][09.12.2025. 16:51] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][09.12.2025. 16:51] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][09.12.2025. 16:51] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][09.12.2025. 16:51] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][09.12.2025. 16:51] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][09.12.2025. 16:58] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][09.12.2025. 16:58] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][09.12.2025. 16:58] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][09.12.2025. 16:58] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][09.12.2025. 16:58] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][09.12.2025. 16:58] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][09.12.2025. 16:59] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][09.12.2025. 16:59] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][09.12.2025. 17:12] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][09.12.2025. 17:12] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][09.12.2025. 17:12] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][09.12.2025. 17:12] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][09.12.2025. 17:12] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][09.12.2025. 17:12] Slajd uspešno dodat u prezentaciju Presentation 1.
+[GREŠKA][09.12.2025. 17:35] Nijedan čvor nije selektovan.
+[GREŠKA][09.12.2025. 17:35] Nijedan čvor nije selektovan.
+[OBAVEŠTENJE][09.12.2025. 17:35] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][09.12.2025. 17:35] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][09.12.2025. 17:35] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][09.12.2025. 17:35] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][09.12.2025. 17:36] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][09.12.2025. 17:36] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][09.12.2025. 17:36] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][09.12.2025. 17:36] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][09.12.2025. 17:50] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][09.12.2025. 17:50] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][09.12.2025. 17:50] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][09.12.2025. 17:50] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][09.12.2025. 17:50] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][09.12.2025. 17:50] Slajd uspešno dodat u prezentaciju Presentation 1.
+[GREŠKA][09.12.2025. 17:55] Nijedan čvor nije selektovan.
+[GREŠKA][09.12.2025. 17:55] Nijedan čvor nije selektovan.
+[OBAVEŠTENJE][09.12.2025. 17:56] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][09.12.2025. 17:56] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][09.12.2025. 17:56] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][09.12.2025. 17:56] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][09.12.2025. 17:56] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][09.12.2025. 17:56] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][09.12.2025. 17:56] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][09.12.2025. 17:56] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][09.12.2025. 18:04] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][09.12.2025. 18:04] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][09.12.2025. 18:04] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][09.12.2025. 18:04] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][09.12.2025. 18:04] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][09.12.2025. 18:04] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][09.12.2025. 18:12] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][09.12.2025. 18:12] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][09.12.2025. 18:12] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][09.12.2025. 18:12] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][09.12.2025. 18:12] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][09.12.2025. 18:12] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][09.12.2025. 18:12] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][09.12.2025. 18:12] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][09.12.2025. 18:13] Slajd uspešno dodat u prezentaciju Presentation 2.
+[OBAVEŠTENJE][09.12.2025. 18:13] Slajd uspešno dodat u prezentaciju Presentation 2.
+[OBAVEŠTENJE][09.12.2025. 18:19] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][09.12.2025. 18:19] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][09.12.2025. 18:19] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][09.12.2025. 18:19] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][09.12.2025. 18:19] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][09.12.2025. 18:19] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][09.12.2025. 18:19] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][09.12.2025. 18:19] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][09.12.2025. 18:19] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][09.12.2025. 18:19] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][09.12.2025. 18:19] Slajd uspešno dodat u prezentaciju Presentation 2.
+[OBAVEŠTENJE][09.12.2025. 18:19] Slajd uspešno dodat u prezentaciju Presentation 2.
+[OBAVEŠTENJE][09.12.2025. 18:27] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][09.12.2025. 18:27] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][09.12.2025. 18:27] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][09.12.2025. 18:27] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][09.12.2025. 18:27] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][09.12.2025. 18:27] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][09.12.2025. 18:27] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][09.12.2025. 18:27] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][09.12.2025. 18:27] Slajd uspešno dodat u prezentaciju Presentation 2.
+[OBAVEŠTENJE][09.12.2025. 18:27] Slajd uspešno dodat u prezentaciju Presentation 2.
+[OBAVEŠTENJE][09.12.2025. 18:28] Slajd uspešno dodat u prezentaciju Presentation 2.
+[OBAVEŠTENJE][09.12.2025. 18:28] Slajd uspešno dodat u prezentaciju Presentation 2.
+[OBAVEŠTENJE][09.12.2025. 18:35] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][09.12.2025. 18:35] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][09.12.2025. 18:35] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][09.12.2025. 18:35] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][09.12.2025. 18:35] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][09.12.2025. 18:35] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][09.12.2025. 18:56] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][09.12.2025. 18:56] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][09.12.2025. 18:56] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][09.12.2025. 18:56] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][09.12.2025. 18:56] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][09.12.2025. 18:56] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][09.12.2025. 19:11] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][09.12.2025. 19:11] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][09.12.2025. 19:11] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][09.12.2025. 19:11] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][09.12.2025. 19:11] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][09.12.2025. 19:11] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][09.12.2025. 19:16] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][09.12.2025. 19:16] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][09.12.2025. 19:16] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][09.12.2025. 19:16] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][09.12.2025. 19:16] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][09.12.2025. 19:16] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][09.12.2025. 19:18] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][09.12.2025. 19:18] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][09.12.2025. 19:18] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][09.12.2025. 19:18] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][09.12.2025. 19:18] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][09.12.2025. 19:18] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][10.12.2025. 13:43] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][10.12.2025. 13:43] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][10.12.2025. 13:43] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][10.12.2025. 13:43] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][10.12.2025. 13:43] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][10.12.2025. 13:43] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][10.12.2025. 13:52] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][10.12.2025. 13:52] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][10.12.2025. 13:52] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][10.12.2025. 13:52] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][10.12.2025. 13:52] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][10.12.2025. 13:52] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][10.12.2025. 13:57] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][10.12.2025. 13:57] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][10.12.2025. 13:58] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][10.12.2025. 13:58] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][10.12.2025. 13:58] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][10.12.2025. 13:58] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][10.12.2025. 14:00] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][10.12.2025. 14:00] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][10.12.2025. 14:00] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][10.12.2025. 14:00] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][10.12.2025. 14:00] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][10.12.2025. 14:00] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][10.12.2025. 14:00] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][10.12.2025. 14:00] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][10.12.2025. 14:01] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][10.12.2025. 14:01] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][13.12.2025. 21:09] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][13.12.2025. 21:09] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][13.12.2025. 21:09] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][13.12.2025. 21:09] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][13.12.2025. 21:09] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][13.12.2025. 21:09] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][13.12.2025. 21:58] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][13.12.2025. 21:58] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][13.12.2025. 21:58] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][13.12.2025. 21:58] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][13.12.2025. 21:58] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][13.12.2025. 21:58] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][13.12.2025. 22:02] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][13.12.2025. 22:02] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][13.12.2025. 22:02] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][13.12.2025. 22:02] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][13.12.2025. 22:02] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][13.12.2025. 22:02] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][25.12.2025. 19:11] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][25.12.2025. 19:11] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][25.12.2025. 19:11] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][25.12.2025. 19:11] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][25.12.2025. 19:11] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][25.12.2025. 19:11] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][25.12.2025. 19:12] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][25.12.2025. 19:12] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][25.12.2025. 19:12] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][25.12.2025. 19:12] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][18.12.2025. 20:48] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][18.12.2025. 20:48] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][18.12.2025. 20:49] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][18.12.2025. 20:49] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][18.12.2025. 20:49] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][18.12.2025. 20:49] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][18.12.2025. 20:51] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][18.12.2025. 20:51] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][18.12.2025. 20:51] Slajd uspešno dodat u prezentaciju Presentation 2.
+[OBAVEŠTENJE][18.12.2025. 20:51] Slajd uspešno dodat u prezentaciju Presentation 2.
+[OBAVEŠTENJE][18.12.2025. 20:54] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][18.12.2025. 20:54] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][18.12.2025. 20:54] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][18.12.2025. 20:54] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][18.12.2025. 20:54] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][18.12.2025. 20:54] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][18.12.2025. 21:32] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][18.12.2025. 21:32] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][18.12.2025. 21:32] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][18.12.2025. 21:32] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][18.12.2025. 21:32] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][18.12.2025. 21:32] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][18.12.2025. 21:51] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][18.12.2025. 21:51] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][18.12.2025. 21:51] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][18.12.2025. 21:51] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][18.12.2025. 21:51] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][18.12.2025. 21:51] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][18.12.2025. 21:55] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][18.12.2025. 21:55] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][18.12.2025. 21:55] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][18.12.2025. 21:55] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][18.12.2025. 21:55] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][18.12.2025. 21:55] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][18.12.2025. 21:58] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][18.12.2025. 21:58] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][18.12.2025. 21:58] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][18.12.2025. 21:58] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][18.12.2025. 21:59] Element uspešno dodat u projekat Project 2.
+[OBAVEŠTENJE][18.12.2025. 21:59] Element uspešno dodat u projekat Project 2.
+[OBAVEŠTENJE][18.12.2025. 21:59] Slajd uspešno dodat u prezentaciju Presentation 2.
+[OBAVEŠTENJE][18.12.2025. 21:59] Slajd uspešno dodat u prezentaciju Presentation 2.
+[OBAVEŠTENJE][18.12.2025. 22:16] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][18.12.2025. 22:16] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][18.12.2025. 22:16] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][18.12.2025. 22:16] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][18.12.2025. 22:16] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][18.12.2025. 22:16] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][18.12.2025. 22:21] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][18.12.2025. 22:21] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][18.12.2025. 22:21] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][18.12.2025. 22:21] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][18.12.2025. 22:21] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][18.12.2025. 22:21] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][18.12.2025. 22:23] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][18.12.2025. 22:23] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][18.12.2025. 22:23] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][18.12.2025. 22:23] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][18.12.2025. 22:24] Element uspešno dodat u projekat Project 2.
+[OBAVEŠTENJE][18.12.2025. 22:24] Element uspešno dodat u projekat Project 2.
+[OBAVEŠTENJE][18.12.2025. 22:24] Slajd uspešno dodat u prezentaciju Presentation 2.
+[OBAVEŠTENJE][18.12.2025. 22:24] Slajd uspešno dodat u prezentaciju Presentation 2.
+[OBAVEŠTENJE][18.12.2025. 22:25] Slajd uspešno uklonjen iz prezentacije Presentation 2.
+[OBAVEŠTENJE][18.12.2025. 22:25] Slajd uspešno uklonjen iz prezentacije Presentation 2.
+[OBAVEŠTENJE][18.12.2025. 22:25] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][18.12.2025. 22:25] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][18.12.2025. 22:45] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][18.12.2025. 22:45] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][19.12.2025. 22:45] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][19.12.2025. 22:45] Projekat uspešno dodat u Workspace.
+[GREŠKA][22.12.2025. 13:39] Nijedan čvor nije selektovan.
+[GREŠKA][22.12.2025. 13:39] Nijedan čvor nije selektovan.
+[OBAVEŠTENJE][22.12.2025. 13:39] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][22.12.2025. 13:39] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][22.12.2025. 13:39] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][22.12.2025. 13:39] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][22.12.2025. 13:39] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][22.12.2025. 13:39] Slajd uspešno dodat u prezentaciju Presentation 1.
+[GREŠKA][22.12.2025. 13:40] Workspace se ne može obrisati.
+[GREŠKA][22.12.2025. 13:40] Workspace se ne može obrisati.
+[OBAVEŠTENJE][22.12.2025. 13:40] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][22.12.2025. 13:40] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][22.12.2025. 13:40] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][22.12.2025. 13:40] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][22.12.2025. 14:02] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][22.12.2025. 14:02] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][22.12.2025. 14:02] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][22.12.2025. 14:02] Element uspešno dodat u projekat Project 1.
+[GREŠKA][22.12.2025. 14:02] Mora da ostane bar jedna prezentacija u projektu.
+[GREŠKA][22.12.2025. 14:02] Mora da ostane bar jedna prezentacija u projektu.
+[OBAVEŠTENJE][22.12.2025. 14:02] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][22.12.2025. 14:02] Slajd uspešno dodat u prezentaciju Presentation 1.
+[GREŠKA][22.12.2025. 14:03] Workspace se ne može obrisati.
+[GREŠKA][22.12.2025. 14:03] Workspace se ne može obrisati.
+[OBAVEŠTENJE][22.12.2025. 14:03] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][22.12.2025. 14:03] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][22.12.2025. 14:03] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][22.12.2025. 14:03] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][22.12.2025. 14:24] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][22.12.2025. 14:24] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][22.12.2025. 14:24] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][22.12.2025. 14:24] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][24.12.2025. 20:08] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][24.12.2025. 20:08] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][24.12.2025. 20:08] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][24.12.2025. 20:08] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][24.12.2025. 20:08] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][24.12.2025. 20:08] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][24.12.2025. 20:09] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][24.12.2025. 20:09] Projekat uspešno uklonjen iz Workspace-a.
+[OBAVEŠTENJE][24.12.2025. 20:09] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][24.12.2025. 20:09] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][24.12.2025. 20:09] Element uspešno dodat u projekat Project 2.
+[OBAVEŠTENJE][24.12.2025. 20:09] Element uspešno dodat u projekat Project 2.
+[OBAVEŠTENJE][24.12.2025. 20:09] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][24.12.2025. 20:09] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][24.12.2025. 21:04] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][24.12.2025. 21:04] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][24.12.2025. 21:04] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][24.12.2025. 21:04] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][24.12.2025. 21:04] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][24.12.2025. 21:04] Slajd uspešno dodat u prezentaciju Presentation 1.
+[GREŠKA][24.12.2025. 21:04] Mora da ostane bar jedna prezentacija u projektu.
+[GREŠKA][24.12.2025. 21:04] Mora da ostane bar jedna prezentacija u projektu.
+[OBAVEŠTENJE][24.12.2025. 21:12] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][24.12.2025. 21:12] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][24.12.2025. 21:12] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][24.12.2025. 21:12] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][24.12.2025. 21:12] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][24.12.2025. 21:12] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][24.12.2025. 21:37] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][24.12.2025. 21:37] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][24.12.2025. 21:37] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][24.12.2025. 21:37] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][24.12.2025. 21:37] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][24.12.2025. 21:37] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][24.12.2025. 21:39] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][24.12.2025. 21:39] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][24.12.2025. 21:39] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][24.12.2025. 21:39] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][24.12.2025. 21:39] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][24.12.2025. 21:39] Slajd uspešno dodat u prezentaciju Presentation 1.
+[GREŠKA][25.12.2025. 19:20] Nijedan čvor nije selektovan.
+[GREŠKA][25.12.2025. 19:20] Nijedan čvor nije selektovan.
+[OBAVEŠTENJE][25.12.2025. 19:20] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][25.12.2025. 19:20] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][25.12.2025. 19:20] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][25.12.2025. 19:20] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][25.12.2025. 19:21] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][25.12.2025. 19:21] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][25.12.2025. 19:21] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][25.12.2025. 19:21] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][25.12.2025. 19:21] Nijedan element nije selektovan za kopiranje.
+[OBAVEŠTENJE][25.12.2025. 19:21] Nijedan element nije selektovan za kopiranje.
+[OBAVEŠTENJE][25.12.2025. 19:22] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][25.12.2025. 19:22] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][25.12.2025. 19:40] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][25.12.2025. 19:40] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][25.12.2025. 19:40] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][25.12.2025. 19:40] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][25.12.2025. 19:40] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][25.12.2025. 19:40] Slajd uspešno dodat u prezentaciju Presentation 1.
+[GREŠKA][26.12.2025. 17:30] Nijedan čvor nije selektovan.
+[GREŠKA][26.12.2025. 17:30] Nijedan čvor nije selektovan.
+[OBAVEŠTENJE][26.12.2025. 17:30] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][26.12.2025. 17:30] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][26.12.2025. 17:30] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][26.12.2025. 17:30] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][26.12.2025. 17:31] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][26.12.2025. 17:31] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][26.12.2025. 17:31] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][26.12.2025. 17:31] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][26.12.2025. 19:53] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][26.12.2025. 19:53] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][26.12.2025. 19:53] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][26.12.2025. 19:53] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][26.12.2025. 19:53] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][26.12.2025. 19:53] Slajd uspešno dodat u prezentaciju Presentation 1.
+[GREŠKA][26.12.2025. 19:53] Nema dovoljno slobodnog prostora na slajdu (mora ostati ≥ 20%).
+[GREŠKA][26.12.2025. 19:53] Nema dovoljno slobodnog prostora na slajdu (mora ostati ≥ 20%).
+[GREŠKA][26.12.2025. 19:56] Nema dovoljno slobodnog prostora na slajdu (mora ostati ≥ 20%).
+[GREŠKA][26.12.2025. 19:56] Nema dovoljno slobodnog prostora na slajdu (mora ostati ≥ 20%).
+[GREŠKA][26.12.2025. 19:56] Nema dovoljno slobodnog prostora na slajdu (mora ostati ≥ 20%).
+[GREŠKA][26.12.2025. 19:56] Nema dovoljno slobodnog prostora na slajdu (mora ostati ≥ 20%).
+[GREŠKA][26.12.2025. 19:56] Nema dovoljno slobodnog prostora na slajdu (mora ostati ≥ 20%).
+[GREŠKA][26.12.2025. 19:56] Nema dovoljno slobodnog prostora na slajdu (mora ostati ≥ 20%).
+[GREŠKA][26.12.2025. 19:57] Nema dovoljno slobodnog prostora na slajdu (mora ostati ≥ 20%).
+[GREŠKA][26.12.2025. 19:57] Nema dovoljno slobodnog prostora na slajdu (mora ostati ≥ 20%).
+[OBAVEŠTENJE][26.12.2025. 20:00] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][26.12.2025. 20:00] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][26.12.2025. 20:00] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][26.12.2025. 20:00] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][26.12.2025. 20:00] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][26.12.2025. 20:00] Slajd uspešno dodat u prezentaciju Presentation 1.
+[GREŠKA][26.12.2025. 20:00] Nema dovoljno slobodnog prostora na slajdu (mora ostati ≥ 20%).
+[GREŠKA][26.12.2025. 20:00] Nema dovoljno slobodnog prostora na slajdu (mora ostati ≥ 20%).
+[GREŠKA][26.12.2025. 20:01] Nema dovoljno slobodnog prostora na slajdu (mora ostati ≥ 20%).
+[GREŠKA][26.12.2025. 20:01] Nema dovoljno slobodnog prostora na slajdu (mora ostati ≥ 20%).
+[OBAVEŠTENJE][27.12.2025. 13:26] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][27.12.2025. 13:26] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][27.12.2025. 13:26] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][27.12.2025. 13:26] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][27.12.2025. 13:26] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][27.12.2025. 13:26] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][27.12.2025. 14:19] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][27.12.2025. 14:19] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][27.12.2025. 14:19] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][27.12.2025. 14:19] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][27.12.2025. 14:19] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][27.12.2025. 14:19] Slajd uspešno dodat u prezentaciju Presentation 1.
+[GREŠKA][27.12.2025. 14:46] Nijedan čvor nije selektovan.
+[GREŠKA][27.12.2025. 14:46] Nijedan čvor nije selektovan.
+[OBAVEŠTENJE][27.12.2025. 14:46] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][27.12.2025. 14:46] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][27.12.2025. 14:46] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][27.12.2025. 14:46] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][27.12.2025. 14:46] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][27.12.2025. 14:46] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][28.12.2025. 23:24] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][28.12.2025. 23:24] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][28.12.2025. 23:24] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][28.12.2025. 23:24] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][28.12.2025. 23:24] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][28.12.2025. 23:24] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][28.12.2025. 23:25] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][28.12.2025. 23:25] Element uspešno dodat u projekat Project 1.
+[GREŠKA][28.12.2025. 23:29] Nema dovoljno slobodnog prostora na slajdu (mora ostati ≥ 20%).
+[GREŠKA][28.12.2025. 23:29] Nema dovoljno slobodnog prostora na slajdu (mora ostati ≥ 20%).
+[GREŠKA][28.12.2025. 23:29] Nema dovoljno slobodnog prostora na slajdu (mora ostati ≥ 20%).
+[GREŠKA][28.12.2025. 23:29] Nema dovoljno slobodnog prostora na slajdu (mora ostati ≥ 20%).
+[OBAVEŠTENJE][28.12.2025. 23:30] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][28.12.2025. 23:30] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][28.12.2025. 23:30] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][28.12.2025. 23:30] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][28.12.2025. 23:40] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][28.12.2025. 23:40] Projekat uspešno dodat u Workspace.
+[OBAVEŠTENJE][28.12.2025. 23:40] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][28.12.2025. 23:40] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][28.12.2025. 23:40] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][28.12.2025. 23:40] Slajd uspešno dodat u prezentaciju Presentation 1.
+[OBAVEŠTENJE][28.12.2025. 23:41] Element uspešno dodat u projekat Project 1.
+[OBAVEŠTENJE][28.12.2025. 23:41] Element uspešno dodat u projekat Project 1.

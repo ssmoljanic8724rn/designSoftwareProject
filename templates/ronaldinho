@@ -1,0 +1,65 @@
+{
+  "name" : "Project 1",
+  "children" : [ {
+    "nodeType" : "presentation",
+    "name" : "Presentation 1",
+    "children" : [ {
+      "nodeType" : "slide",
+      "name" : "Slide 1",
+      "children" : [ {
+        "nodeType" : "image",
+        "name" : "Image",
+        "x" : 102.0,
+        "y" : 65.0,
+        "width" : 200.0,
+        "height" : 120.0,
+        "rotation" : 0.0,
+        "imagePath" : "/images/bogdan.jpeg"
+      } ],
+      "content" : "",
+      "elements" : [ {
+        "elementType" : "image",
+        "name" : "Image",
+        "x" : 102.0,
+        "y" : 65.0,
+        "width" : 200.0,
+        "height" : 120.0,
+        "rotation" : 0.0,
+        "imagePath" : "/images/bogdan.jpeg"
+      } ]
+    } ]
+  } ],
+  "title" : "Project 1",
+  "author" : "Unknown",
+  "number" : 2,
+  "file" : null,
+  "dirty" : true,
+  "presentations" : [ {
+    "name" : "Presentation 1",
+    "children" : [ {
+      "nodeType" : "slide",
+      "name" : "Slide 1",
+      "children" : [ {
+        "nodeType" : "image",
+        "name" : "Image",
+        "x" : 102.0,
+        "y" : 65.0,
+        "width" : 200.0,
+        "height" : 120.0,
+        "rotation" : 0.0,
+        "imagePath" : "/images/bogdan.jpeg"
+      } ],
+      "content" : "",
+      "elements" : [ {
+        "elementType" : "image",
+        "name" : "Image",
+        "x" : 102.0,
+        "y" : 65.0,
+        "width" : 200.0,
+        "height" : 120.0,
+        "rotation" : 0.0,
+        "imagePath" : "/images/bogdan.jpeg"
+      } ]
+    } ]
+  } ]
+}
